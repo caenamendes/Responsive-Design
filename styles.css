@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+}
+
+header {
+  background: #c47f09;
+  color: #fff;
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+header nav ul, li {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  color: #c47f09;
+  margin-bottom: 1rem;
+}
+
+#home {
+  background: url("/agenciacriativa.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+#servicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  
+}
+
+#servicos div {
+  background: white;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+#depoimentos {
+  background: #f6c674;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+#contato form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#contato input,
+#contato textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#contato button {
+  background: #c47f09;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#contato button:hover {
+  background: #dba341;
+}
+
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
